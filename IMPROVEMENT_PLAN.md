@@ -1,0 +1,12 @@
+# Completion plan
+
+1. Correct the repository purpose from the files actually present: the MDX corpus is primarily documentation for a Nextra-style framework/theme (`get-started`, `features/mdx`, `ssg`, `i18n`, themes/docs/blog, code highlighting), not yet a personal design knowledge base.
+2. Decide explicitly whether to preserve this as an archived Nextra documentation/template experiment or convert it into Design Docs. Do not rename/reposition the existing framework documentation as original design content without replacing the corpus.
+3. Inventory authorship/provenance and license of all MDX pages, demo images and theme documentation before portfolio publication. Preserve upstream attribution/licensing where content was copied or forked; remove third-party docs that are not part of the intended project.
+4. If converting to a design knowledge base, define a new IA before migration—for example Principles, Product/UX, UI Systems, Research, Writing, Accessibility, AI/Product Engineering and References—and migrate only reviewed original/authorized content into that structure.
+5. Audit the old `package.json`, `next.config.js`, `_app.js` and theme setup against the currently installed Next.js/Nextra versions. Upgrade through a documented migration path rather than changing framework and content simultaneously; pin Node/package-manager versions.
+6. Normalize page metadata/navigation from the existing `meta.json` hierarchy: unique titles/descriptions, stable slugs, canonical links, previous/next behavior and no orphaned pages; preserve redirects if published URLs have existed.
+7. Add automated internal/external link validation, image/asset existence checks and MDX build validation. Only enable full-text search if the chosen documentation stack actually indexes the intended corpus; otherwise do not claim search.
+8. Improve documentation accessibility: one H1 per page, logical headings, meaningful alt text, keyboard-visible navigation/search, focus states, sufficient contrast, accessible code blocks/callouts and reduced-motion behavior.
+9. Add CI for formatting/MDX validation, broken links and production Next.js build; add a lightweight content-quality check for missing titles/descriptions and verify the generated static routes before deployment.
+10. Rewrite README with the truthful status: original/template provenance, current documentation corpus, intended Design Docs direction (if chosen), stack, content structure, local setup, deployment, licensing and maintenance/archive status.
